@@ -1,0 +1,28 @@
+﻿# Environnements Python
+.venv/
+venv/
+env/
+
+# Fichiers Python générés
+__pycache__/
+*.py[cod]
+
+# Paramètres et secrets locaux
+.env
+.env.*
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.bak
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/

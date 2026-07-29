@@ -1,0 +1,9 @@
+﻿identifiant,nom,adresse,code_postal,code_insee,x,y
+STR001,Maison des aidants,10 rue de Paris,75017,75117,649030.0,6864300.0
+STR002,Plateforme Répit,5 avenue Victor Hugo,80000,80021,648540.0,6976860.0
+STR002,Plateforme Répit,5 avenue Victor Hugo,80000,80021,648540.0,6976860.0
+STR004,Accueil familles,,08000,08105,abc,6951000.0
+STR005,Structure en WGS84,1 rue Exemple,59000,59350,3.0573,50.6292
+STR006,Coordonnées inversées,2 rue Exemple,62000,62193,7045000.0,665000.0
+STR007,Département incohérent,3 rue Exemple,59000,80021,705000.0,7050000.0
+STR008,Coordonnées absentes,4 rue Exemple,62000,62193,,

@@ -1,0 +1,3 @@
+INFO - Contrôle terminé : 8 lignes, 11 anomalies sur 7 lignes.
+INFO - SCR attendu : EPSG:2154 (RGF93 v1 / Lambert-93)
+INFO - Résultats enregistrés dans : /mnt/data/controle_qualite_geodata_lambert93/resultats

@@ -1,0 +1,12 @@
+﻿numero_ligne_source,identifiant,type_anomalie,champ,valeur,message
+3,STR002,DOUBLON_FICHE,nom,Plateforme Répit,"Même combinaison nom, adresse et code postal détectée plusieurs fois."
+3,STR002,DOUBLON_IDENTIFIANT,identifiant,STR002,Cet identifiant apparaît plusieurs fois.
+4,STR002,DOUBLON_FICHE,nom,Plateforme Répit,"Même combinaison nom, adresse et code postal détectée plusieurs fois."
+4,STR002,DOUBLON_IDENTIFIANT,identifiant,STR002,Cet identifiant apparaît plusieurs fois.
+5,STR004,COORDONNEE_INVALIDE,x,,La coordonnée X n'est pas numérique.
+5,STR004,VALEUR_MANQUANTE,adresse,,Le champ adresse est obligatoire.
+6,STR005,SCR_PROBABLEMENT_INCORRECT,x,3.0573,"Les valeurs ressemblent à des coordonnées WGS 84 en degrés, alors que le SCR attendu est EPSG:2154."
+7,STR006,COORDONNEES_XY_INVERSEES,x,7045000.0,L'inversion des coordonnées X et Y replace le point dans la zone attendue.
+8,STR007,INCOHERENCE_GEOGRAPHIQUE,code_insee,80021,Le département du code postal diffère de celui du code INSEE.
+9,STR008,VALEUR_MANQUANTE,x,,Le champ x est obligatoire.
+9,STR008,VALEUR_MANQUANTE,y,,Le champ y est obligatoire.
